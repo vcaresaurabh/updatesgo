@@ -39,9 +39,20 @@ class Component extends DCLogic {
     this.closeMenu = () => this.setState({ menu: false });
     this.submit = (e) => {
       if (e && e.preventDefault) e.preventDefault();
-      this.setState({ sent: true });
+      const form = e && e.target && e.target.closest ? e.target.closest('form') : null;
+      if (!form || (this.state && this.state.status === 'sending')) return;
+      if (form.reportValidity && !form.reportValidity()) return;
+      this.setState({ status: 'sending' });
       clearTimeout(this.sentT);
-      this.sentT = setTimeout(() => this.setState({ sent: false }), 2800);
+      fetch(form.getAttribute('action') || 'thankyou.php', { method: 'POST', body: new FormData(form) })
+        .then((r) => r.text().then((t) => ({ ok: r.ok, t: t })))
+        .then((res) => {
+          const good = res.ok && /thank you/i.test(res.t);
+          if (good) form.reset();
+          this.setState({ status: good ? 'sent' : 'failed' });
+        })
+        .catch(() => this.setState({ status: 'failed' }))
+        .then(() => { this.sentT = setTimeout(() => this.setState({ status: 'idle' }), 4000); });
     };
 
     this.spot = (el, x, y) => {
@@ -351,8 +362,10 @@ class Component extends DCLogic {
       ripples: s.ripples || [],
       marquee: this.marquee,
       submit: this.submit,
-      sent: !!s.sent,
-      notSent: !s.sent
+      idle: !s.status || s.status === 'idle',
+      sending: s.status === 'sending',
+      sent: s.status === 'sent',
+      failed: s.status === 'failed'
     };
   }
 }
