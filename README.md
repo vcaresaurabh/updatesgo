@@ -1,16 +1,11 @@
-# UPDATESGO LLC — website
+# UPDATESGO Printer Guides — updatesgo.com
 
-Static site for [updatesgo.com](https://updatesgo.com). No build step: upload the folder contents to the web root (`public_html`).
+Independent printer how-to guides site. Static HTML/CSS/JS plus one PHP file for the contact form.
+Upload the folder contents to the web root (`public_html`). Published by UPDATESGO LLC.
 
-```
-index.html              Homepage (all main sections)
-terms.html              Terms & Conditions
-privacy-policy.html     Privacy Policy
-refund-policy.html      Refund Policy
-404.html                Not-found page
-assets/css/site.css     All styles
-assets/js/site.js       Interactions: cursor, spotlight, tabs, reveal, ripples
-assets/img/favicon.svg  Favicon
-robots.txt, sitemap.xml SEO
-.htaccess               404 page, compression, caching (Apache/LiteSpeed)
-```
+- `/` home · `/guides/` library · `/guides/<slug>/` 20 guides · `/resources/` · `/about/` · `/contact/`
+- Legal: `/privacy/`, `/terms/`, `/disclaimer/`, `/editorial-policy/`
+- `contact.php` emails form messages to support@updatesgo.com
+- `.htaccess` HTTPS, 301s from the old IT-services URLs, caching, 404
+- Photos: Unsplash (free licence), credited on each guide page
+- Google Ads tag: set `GADS_ID` in the build script; the loader honours Global Privacy Control and waits for consent in the EEA/UK.
