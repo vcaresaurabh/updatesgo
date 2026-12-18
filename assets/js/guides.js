@@ -29,6 +29,10 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
   if (search) search.addEventListener('input', apply);
+  if (search) {
+    var qp = ''; try { qp = new URLSearchParams(location.search).get('q') || ''; } catch (e) {}
+    if (qp) { search.value = qp; apply(); var lib = document.getElementById('library') || search; setTimeout(function () { lib.scrollIntoView({ block: 'start' }); }, 60); }
+  }
   if (btns.length && /^#(setup|fix)$/.test(location.hash)) {
     var b = btns.filter(function (x) { return x.getAttribute('data-filter') === location.hash.slice(1); })[0];
     if (b) b.click();
@@ -57,5 +61,24 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     }, { rootMargin: '-30% 0px -60% 0px' });
     Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
+  }
+
+  /* photo hero: background drifts and cards float against the pointer */
+  var hero = document.querySelector('[data-hero]');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (hero && !still) {
+    var raf = 0;
+    hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function () {
+        hero.style.setProperty('--hx', (x - .5).toFixed(3));
+        hero.style.setProperty('--hy', (y - .5).toFixed(3));
+        hero.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
+        hero.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+      });
+    });
+    hero.addEventListener('pointerleave', function () { hero.style.setProperty('--hx', 0); hero.style.setProperty('--hy', 0); });
   }
 });

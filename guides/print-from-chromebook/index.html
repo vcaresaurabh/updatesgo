@@ -7,7 +7,7 @@
 <meta name="description" content="Set up printing on a Chromebook step by step: save a printer ChromeOS finds, add one by IP address, use USB, and check the print jobs list.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://updatesgo.com/guides/print-from-chromebook/">
-<meta name="theme-color" content="#0A0E14">
+<meta name="theme-color" content="#F4F9F9">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UPDATESGO Printer Guides">
 <meta property="og:title" content="Print from a Chromebook — step-by-step guide | UPDATESGO">
@@ -19,15 +19,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Sora:wght@400;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=cbfbe2b5">
-<script src="/assets/js/site.js?v=cbfbe2b5" defer></script>
-<script src="/assets/js/guides.js?v=cbfbe2b5" defer></script>
+<link rel="stylesheet" href="/assets/css/site.css?v=648822fb">
+<script src="/assets/js/site.js?v=648822fb" defer></script>
+<script src="/assets/js/guides.js?v=648822fb" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://updatesgo.com/"}, {"@type": "ListItem", "position": 2, "name": "All guides", "item": "https://updatesgo.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Print from a Chromebook", "item": "https://updatesgo.com/guides/print-from-chromebook/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Print from a Chromebook: add a Wi-Fi or USB printer without installing drivers", "description": "Set up printing on a Chromebook step by step: save a printer ChromeOS finds, add one by IP address, use USB, and check the print jobs list.", "image": "https://updatesgo.com/assets/img/photos/print-from-chromebook-lg.webp", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "UPDATESGO LLC", "url": "https://updatesgo.com/about/"}, "publisher": {"@type": "Organization", "name": "UPDATESGO LLC", "logo": {"@type": "ImageObject", "url": "https://updatesgo.com/assets/img/favicon.svg"}}, "mainEntityOfPage": "https://updatesgo.com/guides/print-from-chromebook/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Google Cloud Print still work?", "acceptedAnswer": {"@type": "Answer", "text": "No. That service closed at the end of 2020. Chromebooks now print straight to printers on the same network or over USB, which is what this guide sets up."}}, {"@type": "Question", "name": "Do I need to download a driver or app?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not, because ChromeOS has driverless printing built in. Be careful with websites or pop-ups that insist you must download a special Chromebook printer tool or pay to set one up. We never phone readers, ask for payment or ask to control your computer. If your model truly needs something extra, the only safe source is your printer maker’s official website."}}, {"@type": "Question", "name": "Can I print to my home printer when I’m away?", "acceptedAnswer": {"@type": "Answer", "text": "Not through the steps in this guide, which work only on the same network. Some printers offer their own email or cloud printing feature; its details are on the maker’s official website."}}, {"@type": "Question", "name": "Can I change print settings such as two-sided or color?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the print window select More settings. The options shown depend on what the printer reports it can do, so a black-and-white printer will not offer color."}}]}</script>
 </head>
 <body>
-<div class="ug" id="top" data-cursor="true" data-motion="true" data-on-mousemove="onMove" data-on-mouseleave="onLeave" data-on-mousedown="onDown" data-on-mouseup="onUp" style="position: relative; overflow-x: clip; background: #0A0E14; color: #E8F0F4; font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; line-height: 1.5">
+<div class="ug" id="top" data-cursor="true" data-motion="true" data-on-mousemove="onMove" data-on-mouseleave="onLeave" data-on-mousedown="onDown" data-on-mouseup="onUp" style="position: relative; overflow-x: clip; background: #F5F7FA; color: #15252D; font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 16px; line-height: 1.5">
 <header class="hdr">
 <div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px">
 <a class="logo" href="/" aria-label="UPDATESGO Printer Guides home" style="display: flex; align-items: center; gap: 12px">
@@ -50,8 +50,8 @@
 </header>
 <main id="main">
 <section class="hero page-hero guide-hero">
-<div class="aurora amb par-a" aria-hidden="true" style="width: 520px; height: 520px; right: -160px; top: -180px; background: radial-gradient(circle, rgba(45,212,191,.38), rgba(45,212,191,0) 66%)"></div>
-<div class="aurora amb par-b" aria-hidden="true" style="width: 580px; height: 580px; left: -240px; bottom: -300px; background: radial-gradient(circle, rgba(37,99,235,.32), rgba(37,99,235,0) 66%); animation-delay: -8s"></div>
+<div class="aurora amb par-a" aria-hidden="true" style="width: 520px; height: 520px; right: -160px; top: -180px; background: radial-gradient(circle, rgba(45,212,191,0.209), rgba(45,212,191,0.0) 66%)"></div>
+<div class="aurora amb par-b" aria-hidden="true" style="width: 580px; height: 580px; left: -240px; bottom: -300px; background: radial-gradient(circle, rgba(37,99,235,0.176), rgba(37,99,235,0.0) 66%); animation-delay: -8s"></div>
 <div class="hero-grid" aria-hidden="true"></div><div class="hero-hot" aria-hidden="true"></div><div class="hero-glow" aria-hidden="true"></div>
 <div class="wrap ph-row">
 <div class="page-hero-in" data-reveal="">
@@ -89,7 +89,7 @@
 </aside>
 </div>
 </main>
-<footer class="foot" style="position: relative; overflow: hidden; padding-top: 80px; background: #070A0F; border-top: 1px solid rgba(148,197,214,.08)">
+<footer class="foot" style="position: relative; overflow: hidden; padding-top: 80px; background: #F3F5F9; border-top: 1px solid rgba(41,90,107,0.08)">
 <div class="foot-aura amb" aria-hidden="true"></div>
 <div class="foot-grid" aria-hidden="true"></div>
 <div class="foot-hot" aria-hidden="true"></div>
@@ -103,8 +103,8 @@
 <p class="body" style="max-width: 380px">Free, independent printer guides in plain English. We publish reading material only: no phone line, no remote access, nothing for sale.</p>
 <div class="pub-card"><span class="mono-label">Published by</span><span>UPDATESGO LLC<br>4243 Doral Drive, Muskegon, MI 49442-6814, USA</span><a class="foot-link" href="mailto:support@updatesgo.com">support@updatesgo.com</a></div>
 </div>
-<nav aria-label="Setting up guides" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px"><span class="foot-title">Setting up</span><a class="foot-link" href="/guides/set-up-a-new-printer/">Set up a new printer</a><a class="foot-link" href="/guides/connect-printer-to-wifi/">Connect a printer to Wi-Fi</a><a class="foot-link" href="/guides/reconnect-printer-new-router/">Reconnect after a new router</a><a class="foot-link" href="/guides/add-printer-windows-11/">Add a printer in Windows 11</a><a class="foot-link" href="/guides/add-printer-mac/">Add a printer on a Mac</a><a class="foot-link" href="/guides/#setup" style="color:#5EEAD4">All setup guides →</a></nav>
-<nav aria-label="Fixing guides" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px"><span class="foot-title">Fixing a problem</span><a class="foot-link" href="/guides/printer-offline/">Printer says “offline”</a><a class="foot-link" href="/guides/nothing-happens-when-printing/">Nothing happens when you press Print</a><a class="foot-link" href="/guides/print-queue-stuck/">Print jobs stuck in the queue</a><a class="foot-link" href="/guides/paper-jam-no-paper/">Paper jam, even with no paper visible</a><a class="foot-link" href="/guides/printer-wont-pick-up-paper/">Printer won’t pick up paper</a><a class="foot-link" href="/guides/#fix" style="color:#5EEAD4">All fixing guides →</a></nav>
+<nav aria-label="Setting up guides" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px"><span class="foot-title">Setting up</span><a class="foot-link" href="/guides/set-up-a-new-printer/">Set up a new printer</a><a class="foot-link" href="/guides/connect-printer-to-wifi/">Connect a printer to Wi-Fi</a><a class="foot-link" href="/guides/reconnect-printer-new-router/">Reconnect after a new router</a><a class="foot-link" href="/guides/add-printer-windows-11/">Add a printer in Windows 11</a><a class="foot-link" href="/guides/add-printer-mac/">Add a printer on a Mac</a><a class="foot-link" href="/guides/#setup" style="color:#119B85">All setup guides →</a></nav>
+<nav aria-label="Fixing guides" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 12px"><span class="foot-title">Fixing a problem</span><a class="foot-link" href="/guides/printer-offline/">Printer says “offline”</a><a class="foot-link" href="/guides/nothing-happens-when-printing/">Nothing happens when you press Print</a><a class="foot-link" href="/guides/print-queue-stuck/">Print jobs stuck in the queue</a><a class="foot-link" href="/guides/paper-jam-no-paper/">Paper jam, even with no paper visible</a><a class="foot-link" href="/guides/printer-wont-pick-up-paper/">Printer won’t pick up paper</a><a class="foot-link" href="/guides/#fix" style="color:#119B85">All fixing guides →</a></nav>
 <nav aria-label="Site" style="flex: 1 1 160px; min-width: 0; display: flex; flex-direction: column; gap: 12px"><span class="foot-title">Site</span>
 <a class="foot-link" href="/about/">About us</a><a class="foot-link" href="/editorial-policy/">Editorial policy</a><a class="foot-link" href="/resources/">Official websites</a><a class="foot-link" href="/contact/">Contact</a>
 <span class="foot-title" style="margin-top:10px">Legal</span>
@@ -115,11 +115,11 @@
 <div class="giant">UPDATESGO</div>
 </div>
 </div>
-<div style="border-top: 1px solid rgba(148,197,214,.08)">
+<div style="border-top: 1px solid rgba(41,90,107,0.08)">
 <div class="wrap foot-bottom">
 <p class="foot-note"><strong>Independent publisher.</strong> UPDATESGO is not affiliated with, endorsed by or sponsored by any printer, computer or software maker. Product and brand names are trademarks of their owners and are used only to say which devices a guide covers. For drivers, warranty or repairs, use your manufacturer’s official website.</p>
 <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
-<span style="font-size: 14px; color: #8FA3B6">© 2026 UPDATESGO LLC. All rights reserved. Photos from Unsplash, credited on each page.</span>
+<span style="font-size: 14px; color: #495D70">© 2026 UPDATESGO LLC. All rights reserved. Photos from Unsplash, credited on each page.</span>
 <a class="round-btn" data-magnet="" href="#top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a>
 </div>
 </div>
