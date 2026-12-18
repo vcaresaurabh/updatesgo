@@ -534,13 +534,15 @@
 </a>
 </div>
 </div>
-<form class="form-card" aria-label="Contact form" data-on-submit="submit" style="flex: 1 1 420px; min-width: 0">
-<div class="field"><label for="ug-name">Your Name</label><input class="input" id="ug-name" name="name" type="text" placeholder="Full name"></div>
-<div class="field"><label for="ug-email">Your Email</label><input class="input" id="ug-email" name="email" type="email" placeholder="name@company.com"></div>
-<div class="field"><label for="ug-msg">Message</label><textarea class="input" id="ug-msg" name="message" rows="5" placeholder="How can we help your business grow?"></textarea></div>
+<form class="form-card" aria-label="Contact form" action="thankyou.php" method="post" data-on-submit="submit" style="flex: 1 1 420px; min-width: 0">
+<div class="field"><label for="ug-name">Your Name</label><input class="input" id="ug-name" name="name" type="text" placeholder="Full name" autocomplete="name" required></div>
+<div class="field"><label for="ug-email">Your Email</label><input class="input" id="ug-email" name="email" type="email" placeholder="name@company.com" autocomplete="email" required></div>
+<div class="field"><label for="ug-msg">Message</label><textarea class="input" id="ug-msg" name="comment" required rows="5" placeholder="How can we help your business grow?"></textarea></div>
 <button class="btn btn-primary" type="submit" style="width: 100%; height: 54px">
-<div data-if="notSent" style="display:contents"><span>Send Message</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></div>
+<div data-if="idle" style="display:contents"><span>Send Message</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></div>
 <div data-if="sent" style="display:contents;display:none"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Thanks — we’ll be in touch</span></div>
+<div data-if="sending" style="display:contents;display:none"><span>Sending…</span></div>
+<div data-if="failed" style="display:contents;display:none"><span>Couldn’t send — please call +1 810 584 0286</span></div>
 </button>
 </form>
 </div>
