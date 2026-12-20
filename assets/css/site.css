@@ -668,3 +668,4 @@ body{background:#F4F9F9}
 .ug .gcard-num{color:#fff;background:rgba(11,34,54,.55);border-color:rgba(255,255,255,.25);text-shadow:none}
 .ug .biz-note{display:block;margin-top:4px;font-size:12.5px;line-height:1.45;color:#5B6E82}
 .ug .side-card .foot-link{display:flex;align-items:center;gap:8px;flex-direction:row}
+.ug .callout-warn > div > p{margin:0 0 12px}.ug .callout-warn > div > p:last-child{margin-bottom:0}
