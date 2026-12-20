@@ -25,12 +25,12 @@ if ($name === '' || !$email || $message === '' || !$consent) {
     exit;
 }
 
-$to      = 'support@updatesgo.com, updatesgofirst@gmail.com';
+$to      = 'support@updatesgo.us, updatesgofirst@gmail.com';
 $subject = 'UPDATESGO Printer Guides: ' . $topic;
 $body    = "New message from the updatesgo.us contact form\n\n"
          . "Name: $name\nEmail: $email\nTopic: $topic\n\nMessage:\n$message\n\n"
          . "Sent: " . gmdate('Y-m-d H:i') . " UTC\n";
-$headers = "From: UPDATESGO Printer Guides <noreply@updatesgo.com>\r\n"
+$headers = "From: UPDATESGO Printer Guides <noreply@updatesgo.us>\r\n"
          . "Reply-To: $email\r\n"
          . "Content-Type: text/plain; charset=UTF-8\r\n";
 
@@ -38,5 +38,5 @@ if (mail($to, $subject, $body, $headers)) {
     echo 'Thank you. Your message has been received.';
 } else {
     http_response_code(500);
-    echo 'Sorry, the message could not be sent. Please email support@updatesgo.com.';
+    echo 'Sorry, the message could not be sent. Please email support@updatesgo.us.';
 }
