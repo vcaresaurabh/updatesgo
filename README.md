@@ -1,4 +1,4 @@
-# UPDATESGO Printer Guides — updatesgo.com
+# UPDATESGO Printer Guides — updatesgo.us
 
 Independent printer how-to guides site. Static HTML/CSS/JS plus one PHP file for the contact form.
 Upload the folder contents to the web root (`public_html`). Published by UPDATESGO LLC.

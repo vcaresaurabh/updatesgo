@@ -27,7 +27,7 @@ if ($name === '' || !$email || $message === '' || !$consent) {
 
 $to      = 'support@updatesgo.com, updatesgofirst@gmail.com';
 $subject = 'UPDATESGO Printer Guides: ' . $topic;
-$body    = "New message from the updatesgo.com contact form\n\n"
+$body    = "New message from the updatesgo.us contact form\n\n"
          . "Name: $name\nEmail: $email\nTopic: $topic\n\nMessage:\n$message\n\n"
          . "Sent: " . gmdate('Y-m-d H:i') . " UTC\n";
 $headers = "From: UPDATESGO Printer Guides <noreply@updatesgo.com>\r\n"
